@@ -1,6 +1,6 @@
 {
  "name": "夏恩图标合集",
- "description": "by:Rex模块研讨｜共1940个：Rex 透明297・珠光97 + AVDB 40 + 平台1264 + 糖心10 + 儿童24 + 角色208",
+ "description": "by:Rex模块研讨｜共1951个：Rex 透明297・珠光97 + AVDB 40 + 平台1275 + 糖心10 + 儿童24 + 角色208",
  "icons": [
   {
    "name": "TX01 糖心 · 橙粉渐变 · 透明",
@@ -7761,6 +7761,50 @@
   {
    "name": "HeadphoneGirlRingMono",
    "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-headphonegirlringmono.png"
+  },
+  {
+   "name": "Drivemby01",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-drivemby01.png"
+  },
+  {
+   "name": "fych",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-fych.png"
+  },
+  {
+   "name": "AetrixEmby",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-aetrixemby.png"
+  },
+  {
+   "name": "NookReel",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-nookreel.png"
+  },
+  {
+   "name": "Weekday1",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday1.png"
+  },
+  {
+   "name": "Weekday2",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday2.png"
+  },
+  {
+   "name": "Weekday3",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday3.png"
+  },
+  {
+   "name": "Weekday4",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday4.png"
+  },
+  {
+   "name": "Weekday5",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday5.png"
+  },
+  {
+   "name": "Weekday6",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday6.png"
+  },
+  {
+   "name": "Weekday7",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-weekday7.png"
   }
  ]
 }
