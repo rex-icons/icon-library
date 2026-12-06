@@ -1,6 +1,6 @@
 {
  "name": "夏恩图标合集",
- "description": "by:Rex模块研讨｜共1956个：Rex 透明297・珠光97 + AVDB 40 + 平台1280 + 糖心10 + 儿童24 + 角色208",
+ "description": "by:Rex模块研讨｜共2008个：Rex 透明297・珠光97 + AVDB 40 + 平台1332 + 糖心10 + 儿童24 + 角色208",
  "icons": [
   {
    "name": "TX01 糖心 · 橙粉渐变 · 透明",
@@ -7825,6 +7825,214 @@
   {
    "name": "MarkB",
    "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-markb.gif"
+  },
+  {
+   "name": "头条短剧 · 官方标识256",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-toutiao.png"
+  },
+  {
+   "name": "AI短剧网 · 官方标识100",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-aidj66.png"
+  },
+  {
+   "name": "云播短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-yunboduanju.png"
+  },
+  {
+   "name": "逼哩逼哩短剧 · 官方标识512",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-bilibiliav.png"
+  },
+  {
+   "name": "橙果短剧 · 官方标识512",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-chengguoduanju.png"
+  },
+  {
+   "name": "爱果短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-aiguo.png"
+  },
+  {
+   "name": "91短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-91dj1.png"
+  },
+  {
+   "name": "黄瓜短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/rexsq-huanggua.png"
+  },
+  {
+   "name": "黄桃短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/huangtao-duanju.png"
+  },
+  {
+   "name": "熟果短剧 · 官方标识300",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/shuguo-duanju.png"
+  },
+  {
+   "name": "X短剧网 · 官方标识512",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/xduanju-net.png"
+  },
+  {
+   "name": "野果短剧 · 官方标识256",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/yeguo-duanju.png"
+  },
+  {
+   "name": "柚子短剧 · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/youzi-duanju.png"
+  },
+  {
+   "name": "每日大赛 · 官方标识128",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/meiridasai.png"
+  },
+  {
+   "name": "MissAV · 官方标识180",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/missav.png"
+  },
+  {
+   "name": "LissAV · 官方标识192",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/lissav.png"
+  },
+  {
+   "name": "Squidward",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-squidward.gif"
+  },
+  {
+   "name": "GrayGirl",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-graygirl.gif"
+  },
+  {
+   "name": "Miku",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-miku.gif"
+  },
+  {
+   "name": "Reimu",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-reimu.gif"
+  },
+  {
+   "name": "DinoQuestion",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-dinoquestion.gif"
+  },
+  {
+   "name": "DinoSmile",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-dinosmile.gif"
+  },
+  {
+   "name": "DinoDizzy",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-dinodizzy.gif"
+  },
+  {
+   "name": "Kirby",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-kirby.gif"
+  },
+  {
+   "name": "MikuChibi",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-mikuchibi.gif"
+  },
+  {
+   "name": "CupCat",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-cupcat.gif"
+  },
+  {
+   "name": "MaidPink",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-maidpink.gif"
+  },
+  {
+   "name": "NekoPajama",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-nekopajama.gif"
+  },
+  {
+   "name": "Klee",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-klee.gif"
+  },
+  {
+   "name": "MaidBlue",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-maidblue.gif"
+  },
+  {
+   "name": "NekoBoy",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-nekoboy.gif"
+  },
+  {
+   "name": "PurpleTongue",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-purpletongue.gif"
+  },
+  {
+   "name": "MyMelody",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-mymelody.gif"
+  },
+  {
+   "name": "Sun",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-sun.gif"
+  },
+  {
+   "name": "MaidBluePC",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-maidbluepc.gif"
+  },
+  {
+   "name": "HornGirl",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-horngirl.gif"
+  },
+  {
+   "name": "Furina",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-furina.gif"
+  },
+  {
+   "name": "FurinaRide",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-furinaride.gif"
+  },
+  {
+   "name": "MikuGiggle",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-mikugiggle.gif"
+  },
+  {
+   "name": "HuTao",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-hutao.gif"
+  },
+  {
+   "name": "UmaGreen",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-umagreen.gif"
+  },
+  {
+   "name": "GothPink",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-gothpink.gif"
+  },
+  {
+   "name": "MadBunny",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-madbunny.gif"
+  },
+  {
+   "name": "KimonoGirl",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-kimonogirl.gif"
+  },
+  {
+   "name": "HoodieGirl",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-hoodiegirl.gif"
+  },
+  {
+   "name": "GreenEyes",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-greeneyes.gif"
+  },
+  {
+   "name": "KirbyWave",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-kirbywave.gif"
+  },
+  {
+   "name": "Bangboo",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-bangboo.gif"
+  },
+  {
+   "name": "Faust",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-faust.gif"
+  },
+  {
+   "name": "Cinnamoroll",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-cinnamoroll.gif"
+  },
+  {
+   "name": "CheerGroup",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-cheergroup.gif"
+  },
+  {
+   "name": "Butterfly·动图",
+   "url": "https://raw.githubusercontent.com/rex-icons/icon-library/main/square-fast/ty-butterfly.gif"
   }
  ]
 }
